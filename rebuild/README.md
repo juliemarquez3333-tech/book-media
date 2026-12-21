@@ -7,8 +7,9 @@ Ground-up rebuilds of the Weekly Case File (WCF) cases. Cases 001-006 are done a
 Lora is a system font. Playwright + Chromium are preinstalled.
 
 ## Build a case
-Copy a template (templates/wcf006_last_dispatch.py is the newest) to a work folder next to lib.py
-and node_modules, edit CN, the content and the output names, then run `python3 c.py`.
+Run everything from inside rebuild/ (lib.py loads fonts from ./node_modules). Copy a template
+(templates/wcf006_last_dispatch.py is the newest) to rebuild/c.py, edit CN, the content and the output names, then run `python3 c.py`.
+When a case is approved, save its script as templates/wcfNNN_<slug>.py so the next run can reuse it.
 The script prints the content height of every page: each must be under 1000 (px), or text hits the footer.
 Check pages visually: `pdftoppm -r 80 -png file.pdf o` then montage and view.
 
