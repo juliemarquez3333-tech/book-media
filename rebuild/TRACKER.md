@@ -11,7 +11,7 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 004 | The Winter Orchard | LOCKED (v3) | Caleb Rook | Protecting financial interests | Water accounting and deadlines |
 | 005 | The Empty Mold | LOCKED (v4) | Leon Firth | Double financial fraud | Seal number swap, timed test, scale weights |
 | 006 | The Last Dispatch | LOCKED (v4) | Tomas Wren | Revenge for his mother | Slip vs photo count, printer clock offset |
-| 007 | The Quiet Frequency | DRAFT (v2) | Felix Dunmore | Blackmail (victim was blackmailing him over the Fenwick Fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), breaker-off time vs cameras |
+| 007 | The Quiet Frequency | DRAFT (v3) | Fraser Dunmore | Blackmail (victim was blackmailing him over the Hollis Flats fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), watch impact + breaker-off time vs cameras |
 | 008 | The Borrowed Negative | DRAFT (v2) | Anselm Brecht | Protecting another person (his mother's false 1987 affidavit) | Contact-sheet edge numbers: one Monday frame (plate/tab state), negative store sign-out |
 | 009-052 | (titles in Kit) | TODO | | | |
 
@@ -20,7 +20,7 @@ Simone Vale, Priya Shah, Nolan Reed, Lena Ortiz, Caleb Moss, Luc Moreau, Owen Pr
 Graham Tull, Nadia Rowe, H. Marsh, R. Okafor, David Kincaid, Marcus Bell, Iris Calder, Captain Vance,
 Caleb Rook, Nia Baird, Soraya Finch, Iris Weller, Ada Mire, Leon Firth, Tamsin Hale, Emil Darrow,
 Beatrice Saye, Martin Quade, Elara Quade, Tomas Wren, June Halberd, Silas Cobb, Celeste Orr, Ruth Wren,
-Arlen Hask, Corinne Dulac, Bram Ostrow, Teodora Pike, Felix Dunmore,
+Arlen Hask, Corinne Dulac, Bram Ostrow, Teodora Pike, Fraser Dunmore,
 Leona Pell, Anselm Brecht, Rupert Haldane, Mireille Okonjo, Desmond Kray, Pip Arno, O. Fitch, Margit Solberg.
 
 ## Motives still unused
@@ -28,5 +28,6 @@ Inheritance (as the real motive), mistaken identity, family secret,
 personal betrayal, jealousy, a decades-old grievance (other than 006's).
 
 ## Notes
+- This name list is not complete for 001-006 (e.g. Felix Ordoñez in 004, Fenwick Delivery in 005). Before using a name, also grep the locked PDFs: `pdftotext cases/*.pdf`.
 - 007/008: Kit emails name the victims "Arlen Moss" and "Leona Wren"; Moss and Wren were already used, so the rebuilds use Arlen Hask and Leona Pell. Update that sentence in each Case Delivery email on approval.
 - 008's setting keeps the Kit name "Calder Film Archive" (Calder also appears as a surname in 002).
