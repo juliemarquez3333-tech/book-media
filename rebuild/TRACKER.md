@@ -13,7 +13,7 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 006 | The Last Dispatch | LOCKED (v4) | Tomas Wren | Revenge for his mother | Slip vs photo count, printer clock offset |
 | 007 | The Quiet Frequency | LOCKED (v4) | Fraser Dunmore | Blackmail (victim was blackmailing him over the Hollis Flats fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), watch impact + breaker-off time vs cameras |
 | 008 | The Borrowed Negative | LOCKED (v3) | Anselm Brecht | Protecting another person (his mother's false 1987 affidavit) | Contact-sheet edge numbers: one Monday frame (plate/tab state), negative store sign-out |
-| 009 | The Ninth Pallet | DRAFT (v3) | Lyle Penhallow | Jealousy (his wife left him for the victim) | Lane 9 scale deltas (-96/+288 kg = top layer swapped for 36 kg brine blocks), Freezer 4 scans, reprinted observer sheet |
+| 009 | The Ninth Pallet | LOCKED (v3) | Lyle Penhallow | Jealousy (his wife left him for the victim) | Lane 9 scale deltas (-96/+288 kg = top layer swapped for 36 kg brine blocks), Freezer 4 scans, reprinted observer sheet |
 | 010-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
