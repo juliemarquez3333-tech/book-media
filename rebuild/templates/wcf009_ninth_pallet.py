@@ -85,7 +85,7 @@ P.append(page(7,f'''<div class=k>File E // Behind the shift</div><h2 style="marg
 {"".join(f'<div style="display:flex;gap:14px;margin-bottom:8px"><div style="flex:none;border:1px solid #cdbb9f;height:80px;width:70px;overflow:hidden">{bust(*crew[i][2:5]).replace(chr(119)+"idth=\"92\" height=\"104\"","width=\"70\" height=\"80\"")}</div><div><div style="font:700 21px/1.1 BS;color:#7A161E">{crew[i][0]}</div><div style="font-size:14.5px;line-height:1.45">“{q}”</div></div></div>' for i,q in st)}'''))
 
 names=['M. Sandoval','K. Adeyemi','I. Thorsby','L. Penhallow']
-grid='<table><tr><th>Suspect</th><th style="width:21%">Could reach lane 9?</th><th style="width:21%">Master-clock record?</th><th style="width:21%">Story holds?</th><th style="width:21%">Motive?</th></tr>'+''.join(f'<tr><td style="height:31px"><b>{n}</b></td><td></td><td></td><td></td><td></td></tr>' for n in names)+'</table>'
+grid='<table><tr><th>Suspect</th><th style="width:21%">Reach lane 9?</th><th style="width:21%">Master-clock record?</th><th style="width:21%">Story holds?</th><th style="width:21%">Motive?</th></tr>'+''.join(f'<tr><td style="height:31px"><b>{n}</b></td><td></td><td></td><td></td><td></td></tr>' for n in names)+'</table>'
 qs=[('Who killed Dorian Reeve?',1),('What was hidden in P-09, and how do the scale readings prove it?',2),('When was the pallet changed, and who had the opportunity?',2),('How was Dorian directed into the path of the falling load?',2),('Why did the killer want Dorian dead?',2)]
 HT='<b>1.</b> Turn each change on the lane 9 scale into a number of cases.<br><b>2.</b> Only one place holds cases of that weight. Who was there, and when?<br><b>3.</b> Test every alibi against the minutes when P-09 was being changed.'
 def hint():
