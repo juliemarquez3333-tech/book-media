@@ -13,7 +13,8 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 006 | The Last Dispatch | LOCKED (v4) | Tomas Wren | Revenge for his mother | Slip vs photo count, printer clock offset |
 | 007 | The Quiet Frequency | LOCKED (v4) | Fraser Dunmore | Blackmail (victim was blackmailing him over the Hollis Flats fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), watch impact + breaker-off time vs cameras |
 | 008 | The Borrowed Negative | LOCKED (v3) | Anselm Brecht | Protecting another person (his mother's false 1987 affidavit) | Contact-sheet edge numbers: one Monday frame (plate/tab state), negative store sign-out |
-| 009-052 | (titles in Kit) | TODO | | | |
+| 009 | The Ninth Pallet | DRAFT (v2) | Lyle Penhallow | Jealousy (his wife left him for the victim) | Lane 9 scale deltas (-96/+288 kg = top layer swapped for 36 kg brine blocks), Freezer 4 scans, reprinted observer sheet |
+| 010-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
 Simone Vale, Priya Shah, Nolan Reed, Lena Ortiz, Caleb Moss, Luc Moreau, Owen Pratt, Lucia Ferrante,
@@ -21,11 +22,12 @@ Graham Tull, Nadia Rowe, H. Marsh, R. Okafor, David Kincaid, Marcus Bell, Iris C
 Caleb Rook, Nia Baird, Soraya Finch, Iris Weller, Ada Mire, Leon Firth, Tamsin Hale, Emil Darrow,
 Beatrice Saye, Martin Quade, Elara Quade, Tomas Wren, June Halberd, Silas Cobb, Celeste Orr, Ruth Wren,
 Arlen Hask, Corinne Dulac, Bram Ostrow, Teodora Pike, Fraser Dunmore,
-Leona Pell, Anselm Brecht, Rupert Haldane, Mireille Okonjo, Desmond Kray, Pip Arno, O. Fitch, Margit Solberg.
+Leona Pell, Anselm Brecht, Rupert Haldane, Mireille Okonjo, Desmond Kray, Pip Arno, O. Fitch, Margit Solberg,
+Dorian Reeve, Marguerite Sandoval, Kwame Adeyemi, Ingrid Thorsby, Lyle Penhallow, Rosalind Penhallow.
 
 ## Motives still unused
 Inheritance (as the real motive), mistaken identity, family secret,
-personal betrayal, jealousy, a decades-old grievance (other than 006's).
+personal betrayal, a decades-old grievance (other than 006's).
 
 ## Notes
 - This name list is not complete for 001-006 (e.g. Felix Ordoñez in 004, Fenwick Delivery in 005). Before using a name, also grep the locked PDFs: `pdftotext cases/*.pdf`.
