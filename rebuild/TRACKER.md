@@ -11,7 +11,7 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 004 | The Winter Orchard | LOCKED (v3) | Caleb Rook | Protecting financial interests | Water accounting and deadlines |
 | 005 | The Empty Mold | LOCKED (v4) | Leon Firth | Double financial fraud | Seal number swap, timed test, scale weights |
 | 006 | The Last Dispatch | LOCKED (v4) | Tomas Wren | Revenge for his mother | Slip vs photo count, printer clock offset |
-| 007 | The Quiet Frequency | DRAFT (v3) | Fraser Dunmore | Blackmail (victim was blackmailing him over the Hollis Flats fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), watch impact + breaker-off time vs cameras |
+| 007 | The Quiet Frequency | DRAFT (v4) | Fraser Dunmore | Blackmail (victim was blackmailing him over the Hollis Flats fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), watch impact + breaker-off time vs cameras |
 | 008 | The Borrowed Negative | DRAFT (v2) | Anselm Brecht | Protecting another person (his mother's false 1987 affidavit) | Contact-sheet edge numbers: one Monday frame (plate/tab state), negative store sign-out |
 | 009-052 | (titles in Kit) | TODO | | | |
 
