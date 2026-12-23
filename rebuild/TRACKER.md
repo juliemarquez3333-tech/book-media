@@ -15,7 +15,7 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 008 | The Borrowed Negative | LOCKED (v3) | Anselm Brecht | Protecting another person (his mother's false 1987 affidavit) | Contact-sheet edge numbers: one Monday frame (plate/tab state), negative store sign-out |
 | 009 | The Ninth Pallet | LOCKED (v3) | Lyle Penhallow | Jealousy (his wife left him for the victim) | Lane 9 scale deltas (-96/+288 kg = top layer swapped for 36 kg brine blocks), Freezer 4 scans, reprinted observer sheet |
 | 010 | The Wrong Tide | LOCKED (v3) | Callum Ferris | Inheritance (cousin inherits Grayfen Farm if Sable dies before the estate settles; $3.1M developer offer) | Tide interpolation: M-4 walkway dry at 6:40 (1.47 m vs 1.75 m deck); route windows (ford/causeway close, kayak channel opens 6:15); tower door badges only on entry (two badge-ins) |
-| 011 | The False Hem | DRAFT (v3) | Agathe Linley | Personal betrayal (passed over as Orla's successor after 14 years) | Daily tracer-thread colours (green first released 6:40, over cut blue stitches); green spool accounting (G-3 short 3.6 m, bodice holds 2.0 m = 1.6 m in hem); Orla's code used at 6:52 while she was on camera |
+| 011 | The False Hem | LOCKED (v3) | Agathe Linley | Personal betrayal (passed over as Orla's successor after 14 years) | Daily tracer-thread colours (green first released 6:40, over cut blue stitches); green spool accounting (G-3 short 3.6 m, bodice holds 2.0 m = 1.6 m in hem); Orla's code used at 6:52 while she was on camera |
 | 012-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
