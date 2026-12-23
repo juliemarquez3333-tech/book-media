@@ -14,7 +14,9 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 007 | The Quiet Frequency | LOCKED (v4) | Fraser Dunmore | Blackmail (victim was blackmailing him over the Hollis Flats fire) | Wrong relay carried the 9:40 voice (coverage table + dead K2 relay), watch impact + breaker-off time vs cameras |
 | 008 | The Borrowed Negative | LOCKED (v3) | Anselm Brecht | Protecting another person (his mother's false 1987 affidavit) | Contact-sheet edge numbers: one Monday frame (plate/tab state), negative store sign-out |
 | 009 | The Ninth Pallet | LOCKED (v3) | Lyle Penhallow | Jealousy (his wife left him for the victim) | Lane 9 scale deltas (-96/+288 kg = top layer swapped for 36 kg brine blocks), Freezer 4 scans, reprinted observer sheet |
-| 010-052 | (titles in Kit) | TODO | | | |
+| 010 | The Wrong Tide | DRAFT (v2) | Callum Ferris | Inheritance (cousin inherits Grayfen Farm if Sable dies before the estate settles; $3.1M developer offer) | Tide interpolation: M-4 walkway dry at 6:40 (1.47 m vs 1.75 m deck); route windows (ford/causeway close, kayak channel opens 6:15); tower door badges only on entry (two badge-ins) |
+| 011 | The False Hem | DRAFT (v2) | Agathe Linley | Personal betrayal (passed over as Orla's successor after 14 years) | Daily tracer-thread colours (green first released 6:40, over cut blue stitches); green spool accounting (G-3 short 3.6 m, bodice holds 2.0 m = 1.6 m in hem); Orla's code used at 6:52 while she was on camera |
+| 012-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
 Simone Vale, Priya Shah, Nolan Reed, Lena Ortiz, Caleb Moss, Luc Moreau, Owen Pratt, Lucia Ferrante,
@@ -23,13 +25,15 @@ Caleb Rook, Nia Baird, Soraya Finch, Iris Weller, Ada Mire, Leon Firth, Tamsin H
 Beatrice Saye, Martin Quade, Elara Quade, Tomas Wren, June Halberd, Silas Cobb, Celeste Orr, Ruth Wren,
 Arlen Hask, Corinne Dulac, Bram Ostrow, Teodora Pike, Fraser Dunmore,
 Leona Pell, Anselm Brecht, Rupert Haldane, Mireille Okonjo, Desmond Kray, Pip Arno, O. Fitch, Margit Solberg,
-Dorian Reeve, Marguerite Sandoval, Kwame Adeyemi, Ingrid Thorsby, Lyle Penhallow, Rosalind Penhallow.
+Dorian Reeve, Marguerite Sandoval, Kwame Adeyemi, Ingrid Thorsby, Lyle Penhallow, Rosalind Penhallow,
+Sable Kent, Edmund Kent, Wendell Ashby, Maren Tully, Theo Lindqvist, Callum Ferris, (Pryce & Abbot, Saltmere Homes),
+Orla Brannock, Agathe Linley, Philippa Hesketh, Yusuf Demir, Rafferty Cole, Imogen Tate, Amalia Rinaldi.
 
 ## Motives still unused
-Inheritance (as the real motive), mistaken identity, family secret,
-personal betrayal, a decades-old grievance (other than 006's).
+Mistaken identity, family secret, a decades-old grievance (other than 006's).
 
 ## Notes
 - This name list is not complete for 001-006 (e.g. Felix Ordoñez in 004, Fenwick Delivery in 005). Before using a name, also grep the locked PDFs: `pdftotext cases/*.pdf`.
 - 007/008: Kit emails name the victims "Arlen Moss" and "Leona Wren"; Moss and Wren were already used, so the rebuilds use Arlen Hask and Leona Pell. Update that sentence in each Case Delivery email on approval.
+- 011: Kit emails name the victim "Orla Finch"; Finch was already used (004), so the rebuild uses Orla Brannock. Update that sentence in the Case Delivery email on approval.
 - 008's setting keeps the Kit name "Calder Film Archive" (Calder also appears as a surname in 002).
