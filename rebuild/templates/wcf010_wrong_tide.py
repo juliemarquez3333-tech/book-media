@@ -1,6 +1,6 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='010'
-OUT='../drafts/WCF-010_The_Wrong_Tide_'
+OUT='../cases/WCF-010_The_Wrong_Tide_'
 VER='v3'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
