@@ -95,7 +95,7 @@ P.append(page(6,f'''<div class=k>File D // 6:00 to 6:45 p.m.</div><h2 style="mar
 <div style="display:flex;gap:18px;margin-top:4px">{doc('TOWER DOOR · BADGE LOG','5:58:20 badge in: C. Ferris<br>6:39:00 badge in: C. Ferris<br>No other entries 5:00 to 7:00 p.m.<br><i>The door locks itself when it shuts. The badge reader is on the outside only and records every entry. Anyone inside can walk out without a badge.</i>')}{doc('DOCK','The dock is out of view of the gate camera. The rack needs no badge. Kayak K1 was out of service all day (split hull).')}</div>'''))
 
 st=[(0,"I was on the funders’ call from six until Callum shouted. We ran out along the boardwalk together. At M-4 we were shining torches down at the water, looking for her."),
-(1,"I helped Sable clear the gauge intake at M-4, then waded the ford to the Sluice House at a quarter past five, before it got too deep. After that I was stuck on my side. I ran the gates at 6:18 and 6:33, as scheduled."),
+(1,"I helped Sable clear the gauge intake at M-4, then crossed the ford to the Sluice House at a quarter past five, before the tide covered it. After that I was stuck on my side. I ran the gates at 6:18 and 6:33, as scheduled."),
 (2,"I walked out along the spit causeway at 5:35 to read the stake. I misjudged the tide and got stranded on the mound, so I radioed in and waited for the launch."),
 (3,"I was in the tower from six. At about twenty to seven I saw Sable on the M-4 walkway with water washing over the boards. She slipped and went in. I radioed straight away. My tracker’s battery died around six.")]
 P.append(page(7,f'''<div class=k>File E // Behind the evening</div><h2 style="margin:6px 0 6px">Papers from the case</h2>
