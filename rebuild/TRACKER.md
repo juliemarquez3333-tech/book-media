@@ -16,7 +16,9 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 009 | The Ninth Pallet | LOCKED (v3) | Lyle Penhallow | Jealousy (his wife left him for the victim) | Lane 9 scale deltas (-96/+288 kg = top layer swapped for 36 kg brine blocks), Freezer 4 scans, reprinted observer sheet |
 | 010 | The Wrong Tide | LOCKED (v3) | Callum Ferris | Inheritance (cousin inherits Grayfen Farm if Sable dies before the estate settles; $3.1M developer offer) | Tide interpolation: M-4 walkway dry at 6:40 (1.47 m vs 1.75 m deck); route windows (ford/causeway close, kayak channel opens 6:15); tower door badges only on entry (two badge-ins) |
 | 011 | The False Hem | LOCKED (v3) | Agathe Linley | Personal betrayal (passed over as Orla's successor after 14 years) | Daily tracer-thread colours (green first released 6:40, over cut blue stitches); green spool accounting (G-3 short 3.6 m, bodice holds 2.0 m = 1.6 m in hem); Orla's code used at 6:52 while she was on camera |
-| 012-052 | (titles in Kit) | TODO | | | |
+| 012 | The Spare Cylinder | DRAFT (v2) | Petra Vasko | Mistaken identity (trap set for director Hector Lomax, who was to testify at her licence hearing; he handed the demo to Lin at 9:50) | Stamped serial + tare vs scale weight (stand cylinder M-2208 = 2.7 kg gas, full; barcode collars swapped); staging seal numbers ST-62/63 date the swap to 9:12-9:13; only Petra off-record then |
+| 013 | The Third Bell | DRAFT (v2) | Ione Carrow | Family secret (Gideon was her son Laurie's father and was about to tell him) | Sound-loss sums: soft strike 3 (100 dB) arrives at North Ridge at 36 dB, under 41 dB background, so her "heard, clear" is impossible; radio signal strength (strong during strikes, weak from the ridge) puts her at the works |
+| 014-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
 Simone Vale, Priya Shah, Nolan Reed, Lena Ortiz, Caleb Moss, Luc Moreau, Owen Pratt, Lucia Ferrante,
@@ -27,13 +29,17 @@ Arlen Hask, Corinne Dulac, Bram Ostrow, Teodora Pike, Fraser Dunmore,
 Leona Pell, Anselm Brecht, Rupert Haldane, Mireille Okonjo, Desmond Kray, Pip Arno, O. Fitch, Margit Solberg,
 Dorian Reeve, Marguerite Sandoval, Kwame Adeyemi, Ingrid Thorsby, Lyle Penhallow, Rosalind Penhallow,
 Sable Kent, Edmund Kent, Wendell Ashby, Maren Tully, Theo Lindqvist, Callum Ferris, (Pryce & Abbot, Saltmere Homes),
-Orla Brannock, Agathe Linley, Philippa Hesketh, Yusuf Demir, Rafferty Cole, Imogen Tate, Amalia Rinaldi.
+Orla Brannock, Agathe Linley, Philippa Hesketh, Yusuf Demir, Rafferty Cole, Imogen Tate, Amalia Rinaldi,
+Lin Torrance, Petra Vasko, Gustav Achterberg, Joaquin Reyes, Celia Brandt, Hector Lomax, (St. Brigid's Hospital),
+Gideon Lark, Ione Carrow, Ewan Carrow, Laurie Carrow, Marek Holloway, Bronwen Tregarth, Caspian Wolde.
 
 ## Motives still unused
-Mistaken identity, family secret, a decades-old grievance (other than 006's).
+A decades-old grievance (other than 006's).
 
 ## Notes
 - This name list is not complete for 001-006 (e.g. Felix Ordoñez in 004, Fenwick Delivery in 005). Before using a name, also grep the locked PDFs: `pdftotext cases/*.pdf`.
 - 007/008: Kit emails name the victims "Arlen Moss" and "Leona Wren"; Moss and Wren were already used, so the rebuilds use Arlen Hask and Leona Pell. Update that sentence in each Case Delivery email on approval.
 - 011: Kit emails name the victim "Orla Finch"; Finch was already used (004), so the rebuild uses Orla Brannock. Update that sentence in the Case Delivery email on approval.
+- 012: the Sealed Solution email asks how the regulator "was altered"; in the rebuild the regulator was not altered (a full cylinder was swapped in). Adjust that sentence on approval.
+- 013: the Case Delivery email mentions footwear trace evidence; the rebuild has none (radio signal strength instead). Adjust that sentence on approval.
 - 008's setting keeps the Kit name "Calder Film Archive" (Calder also appears as a surname in 002).
