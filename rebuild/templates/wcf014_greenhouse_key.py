@@ -60,7 +60,7 @@ P.append(page(3,f'''<div class=k>File A // The chamber wing</div><h2 style="marg
 <div style="display:flex;gap:20px;margin-top:12px"><div style="flex:1;font-size:14px">
 <p><b>The G-3 door.</b> Opening it from outside needs a staff badge, and the log records whose. Opening it from inside needs no badge: the log records only “opened from inside”. One badge opens the door once; anyone beside the badge holder can walk in with them.</p>
 <p><b>The G-3 motion sensor</b> logs whether anything inside is moving, minute by minute. It cannot tell how many people.</p>
-<p><b>The chamber annex</b> holds the G-3 control panel. Unlike G-3, it has a one-person gate: everyone entering must badge separately, and its occupancy count shows nobody inside before any override this month.</p><p><b>The main gate</b> is the only way on or off the site, and every pass through it is badged.</p></div>
+<p><b>The chamber annex</b> holds the G-3 control panel. Unlike G-3, it has a one-person gate: everyone entering must badge separately, and its occupancy record confirms the annex was empty immediately before each recorded badge entry.</p><p><b>The main gate</b> is the only way on or off the site, and every pass through it is badged.</p></div>
 <div style="flex:0 0 210px"><div class=k style="font-size:11px;margin-bottom:2px">Walk to G-3</div>{tab(['From','Time'],walk,[None,'62px'])}<p style="font-size:12.5px;line-height:1.4">Fastest tested times. Same in both directions.</p></div></div>
 <p style="font-size:13.5px"><b>Master clock.</b> Door logs, the motion sensor, the climate controller, cameras, the seed-store scanner and the staff tablets all keep time from one clock.</p>'''))
 
