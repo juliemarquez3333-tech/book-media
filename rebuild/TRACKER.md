@@ -17,7 +17,7 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 010 | The Wrong Tide | LOCKED (v3) | Callum Ferris | Inheritance (cousin inherits Grayfen Farm if Sable dies before the estate settles; $3.1M developer offer) | Tide interpolation: M-4 walkway dry at 6:40 (1.47 m vs 1.75 m deck); route windows (ford/causeway close, kayak channel opens 6:15); tower door badges only on entry (two badge-ins) |
 | 011 | The False Hem | LOCKED (v3) | Agathe Linley | Personal betrayal (passed over as Orla's successor after 14 years) | Daily tracer-thread colours (green first released 6:40, over cut blue stitches); green spool accounting (G-3 short 3.6 m, bodice holds 2.0 m = 1.6 m in hem); Orla's code used at 6:52 while she was on camera |
 | 012 | The Spare Cylinder | LOCKED (v3) | Petra Vasko | Mistaken identity (trap set for director Hector Lomax, who was to testify at her licence hearing; he handed the demo to Lin at 9:50) | Stamped serial + tare vs scale weight (stand cylinder M-2208 = 2.7 kg gas, full; barcode collars swapped); staging seal numbers ST-62/63 date the swap to 9:12-9:13; only Petra off-record then |
-| 013 | The Third Bell | DRAFT (v3) | Ione Carrow | Family secret (Gideon was her son Laurie's father and was about to tell him) | Sound-loss sums: soft strike 3 (100 dB) arrives at North Ridge at 36 dB, under 41 dB background, so her "heard, clear" is impossible; radio signal strength (strong during strikes, weak from the ridge) puts her at the works |
+| 013 | The Third Bell | LOCKED (v3) | Ione Carrow | Family secret (Gideon was her son Laurie's father and was about to tell him) | Sound-loss sums: soft strike 3 (100 dB) arrives at North Ridge at 36 dB, under 41 dB background, so her "heard, clear" is impossible; radio signal strength (strong during strikes, weak from the ridge) puts her at the works |
 | 014-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
@@ -41,5 +41,5 @@ A decades-old grievance (other than 006's).
 - 007/008: Kit emails name the victims "Arlen Moss" and "Leona Wren"; Moss and Wren were already used, so the rebuilds use Arlen Hask and Leona Pell. Update that sentence in each Case Delivery email on approval.
 - 011: Kit emails name the victim "Orla Finch"; Finch was already used (004), so the rebuild uses Orla Brannock. Update that sentence in the Case Delivery email on approval.
 - 012: Sealed Solution email sentence about the regulator "being altered" was rewritten on lock to match the rebuild (cylinder swap).
-- 013: the Case Delivery email mentions footwear trace evidence; the rebuild has none (radio signal strength instead). Adjust that sentence on approval.
+- 013: Case Delivery email sentence about footwear trace evidence was rewritten on lock to match the rebuild (radio log).
 - 008's setting keeps the Kit name "Calder Film Archive" (Calder also appears as a surname in 002).
