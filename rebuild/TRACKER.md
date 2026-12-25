@@ -19,7 +19,9 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 012 | The Spare Cylinder | LOCKED (v3) | Petra Vasko | Mistaken identity (trap set for director Hector Lomax, who was to testify at her licence hearing; he handed the demo to Lin at 9:50) | Stamped serial + tare vs scale weight (stand cylinder M-2208 = 2.7 kg gas, full; barcode collars swapped); staging seal numbers ST-62/63 date the swap to 9:12-9:13; only Petra off-record then |
 | 013 | The Third Bell | LOCKED (v3) | Ione Carrow | Family secret (Gideon was her son Laurie's father and was about to tell him) | Sound-loss sums: soft strike 3 (100 dB) arrives at North Ridge at 36 dB, under 41 dB background, so her "heard, clear" is impossible; radio signal strength (strong during strikes, weak from the ridge) puts her at the works |
 | 014 | The Greenhouse Key | LOCKED (v3) | Delphine Coyle (born Arkwright) | Decades-old grievance (Liora's 2001 crop trial cost her family's farm its organic status) | Leaf-age dating: leaves 6-8 open and clean when P-18 went on, so P-18 didn't scorch them; 2 days a leaf dates the damage to Dec 8-10, matching only the Dec 9 48°C override (her annex badge); one badge in at 6:55, someone else opened from inside at 7:52 |
-| 015-052 | (titles in Kit) | TODO | | | |
+| 015 | The Unbalanced Ledger | DRAFT (v2) | Dominic Farrow | Hidden debt ($47,900 private loan due Monday, falsely declared as none) | Note-by-note cash reconciliation: $100s balance exactly (565), so W-71's 486 × $100 never left; short notes are 972 × $50, kept only in R-3, opened after the 2:00 count only by him at 4:12; ATM journal silent 6:57-7:38 while a visitor was buzzed into the suite 6:59-7:36 |
+| 016 | The Lantern Crossing | DRAFT (v2) | Wesley Kingdon | Old rivalry over an award (his 2019 gallantry medal was for a rescue Orrin made; Orrin asked the committee to correct it) | Engine minutes (+32 = 4 × 8) and reset cycles (+4) = two return trips, not three; East ramp camera confirms trips 1 and 3, so trip 2 is fake and the ferry sat at West (cars off 7:16) during the 7:36 cable release; Hugo's East pole tests never 30 min apart (road 15 min each way) |
+| 017-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
 Simone Vale, Priya Shah, Nolan Reed, Lena Ortiz, Caleb Moss, Luc Moreau, Owen Pratt, Lucia Ferrante,
@@ -33,10 +35,12 @@ Sable Kent, Edmund Kent, Wendell Ashby, Maren Tully, Theo Lindqvist, Callum Ferr
 Orla Brannock, Agathe Linley, Philippa Hesketh, Yusuf Demir, Rafferty Cole, Imogen Tate, Amalia Rinaldi,
 Lin Torrance, Petra Vasko, Gustav Achterberg, Joaquin Reyes, Celia Brandt, Hector Lomax, (St. Brigid's Hospital),
 Gideon Lark, Ione Carrow, Ewan Carrow, Laurie Carrow, Marek Holloway, Bronwen Tregarth, Caspian Wolde,
-Liora Mott, Delphine Coyle (Arkwright), Anand Kesavan, Saoirse Dunleavy, Tobias Grunewald.
+Liora Mott, Delphine Coyle (Arkwright), Anand Kesavan, Saoirse Dunleavy, Tobias Grunewald,
+Anika Sloane, Dominic Farrow, Esme Calloway, Victor Strand, Rhea Tanaka, R. Holm, (Ostberg Private Lending, Grayhaven CU),
+Orrin Lattimer, Wesley Kingdon, Hugo Castell, Marisol Quintero, Nell Sorensen, Abel Strom, (Kettle Bridge, Riverway Gallantry Medal).
 
 ## Motives still unused
-None of the original list left; next ideas: a hidden debt, an old rivalry over an award, covering for an accident.
+None of the original list left; hidden debt (015) and rivalry over an award (016) now used. Next ideas: covering for an accident, a stolen idea or invention, protecting a career secret (forged qualification).
 
 ## Notes
 - This name list is not complete for 001-006 (e.g. Felix Ordoñez in 004, Fenwick Delivery in 005). Before using a name, also grep the locked PDFs: `pdftotext cases/*.pdf`.
@@ -46,3 +50,5 @@ None of the original list left; next ideas: a hidden debt, an old rivalry over a
 - 013: Case Delivery email sentence about footwear trace evidence was rewritten on lock to match the rebuild (radio log).
 - 014: Case Delivery and Sealed Solution sentences about "inspection tracers" were rewritten on lock to match the rebuild (override log, door log).
 - 008's setting keeps the Kit name "Calder Film Archive" (Calder also appears as a surname in 002).
+- 016: Kit emails name the victim "Orrin Hale"; Hale was already used (005), so the rebuild uses Orrin Lattimer. Update that sentence in the Case Delivery email on approval.
+- 017 teaser: Kit names the evaluator "Lenora Vey"; Vey is unused so far.
