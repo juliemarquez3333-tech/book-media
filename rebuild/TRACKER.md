@@ -21,7 +21,9 @@ DRAFT (in drafts/, waiting for Julie's review), TODO.
 | 014 | The Greenhouse Key | LOCKED (v3) | Delphine Coyle (born Arkwright) | Decades-old grievance (Liora's 2001 crop trial cost her family's farm its organic status) | Leaf-age dating: leaves 6-8 open and clean when P-18 went on, so P-18 didn't scorch them; 2 days a leaf dates the damage to Dec 8-10, matching only the Dec 9 48°C override (her annex badge); one badge in at 6:55, someone else opened from inside at 7:52 |
 | 015 | The Unbalanced Ledger | LOCKED (v3) | Dominic Farrow | Hidden debt ($47,900 private loan due Monday, falsely declared as none) | Note-by-note cash reconciliation: $100s balance exactly (565), so W-71's 486 × $100 never left; short notes are 972 × $50, kept only in R-3, opened alone between the 2:00 count and the sealed 5:00 transfer only by him at 4:12; ATM journal silent 6:56-7:39; J-884 posted 7:31 after death (7:00-7:25) while a visitor was buzzed into the suite 6:59-7:36 |
 | 016 | The Lantern Crossing | LOCKED (v3) | Wesley Kingdon | Old rivalry over an award (his 2019 gallantry medal was for a rescue Orrin made; Orrin asked the committee to correct it) | Engine minutes (+32 = 4 × 8) and reset cycles (+4) = two return trips, not three; East ramp camera confirms trips 1 and 3, automatic 8-min return at East + engine off 8:18 back-dates trip 3 to leave West 7:54, so trip 2 is fake and the ferry sat at West 7:16-7:54 during the 7:36 cable release; Hugo's East pole tests never 30 min apart (road 15 min each way) |
-| 017-052 | (titles in Kit) | TODO | | | |
+| 017 | The Blue Thread | DRAFT (v2) | Odile Ferrand | Covering for an accident (she scorched the client's rug with the heater against a "no heat" instruction; a second damaged piece meant dismissal and liability) | Mirror-image comparison: kestrel + "1891" reversed in the 4:05 photo, scene photo and the back-to-front 2019 schedule Plate 14, so the copy is studio training copy T-6 (cotton, synthetic blue); switch window 2:35-4:05 in the conservation room (door log, Bay B-17 opened only 4:10/5:30) = only Odile; back corridor has no camera |
+| 018 | The Closed Loop | DRAFT (v2) | Garrick Ashdown | Protecting a career secret (forged water-treatment operator certificate; Talia wanted the original at 7 p.m.) | Tank-level and C-14 meter arithmetic: 1,440 L / 120 L/min and 0.22 kWh = pump started 5:48, stopped 6:37 (5,880 L, 49 min); earlier C-14 load is Ruben's 4:00-4:20 job; Garrick's "running at 5:30" walk-through (radio 5:29-5:38) is false; he used the >1,000 L audit alarm he co-wrote to lure her |
+| 019-052 | (titles in Kit) | TODO | | | |
 
 ## Names already used (do not reuse first or last names)
 Simone Vale, Priya Shah, Nolan Reed, Lena Ortiz, Caleb Moss, Luc Moreau, Owen Pratt, Lucia Ferrante,
@@ -38,9 +40,11 @@ Gideon Lark, Ione Carrow, Ewan Carrow, Laurie Carrow, Marek Holloway, Bronwen Tr
 Liora Mott, Delphine Coyle (Arkwright), Anand Kesavan, Saoirse Dunleavy, Tobias Grunewald,
 Anika Sloane, Dominic Farrow, Esme Calloway, Victor Strand, Rhea Tanaka, R. Holm, (Ostberg Private Lending, Grayhaven CU),
 Orrin Lattimer, Wesley Kingdon, Hugo Castell, Marisol Quintero, Nell Sorensen, Abel Strom, (Kettle Bridge, Riverway Gallantry Medal).
+Lenora Vey, Odile Ferrand, Thaddeus Brook, Barnaby Quill, Henrietta Voss, (Halcyon Loom, Kestrel Medallion, Fairholt Mutual, Arden tapestry, Delacroix claim),
+Talia Greer, Garrick Ashdown, Dalia Mercer, Ruben Salgado, Cornelius Fane, P. Ibarra, (Blue Current, Tidewater Certification).
 
 ## Motives still unused
-None of the original list left; hidden debt (015) and rivalry over an award (016) now used. Next ideas: covering for an accident, a stolen idea or invention, protecting a career secret (forged qualification).
+None of the original list left; hidden debt (015), rivalry over an award (016), covering for an accident (017) and a forged qualification (018) now used. Next ideas: a stolen idea or invention, protecting a lover, a cover-up of an old hit-and-run, silencing a witness to a theft.
 
 ## Notes
 - This name list is not complete for 001-006 (e.g. Felix Ordoñez in 004, Fenwick Delivery in 005). Before using a name, also grep the locked PDFs: `pdftotext cases/*.pdf`.
@@ -51,4 +55,5 @@ None of the original list left; hidden debt (015) and rivalry over an award (016
 - 014: Case Delivery and Sealed Solution sentences about "inspection tracers" were rewritten on lock to match the rebuild (override log, door log).
 - 008's setting keeps the Kit name "Calder Film Archive" (Calder also appears as a surname in 002).
 - 016: Kit emails named the victim "Orrin Hale"; Hale was already used (005), so the rebuild uses Orrin Lattimer. On lock, the Case Delivery sentence was updated (name; "three return trips"; berth interlock replaced by the automatic return) and the Sealed Solution "third crossing" became "third trip".
-- 017 teaser: Kit names the evaluator "Lenora Vey"; Vey is unused so far.
+- 017: rebuild keeps Lenora Vey. On lock, the Case Delivery sentence about "an insurance draft created before intake" no longer matches (rebuild: mirrored photos + training copy); the Sealed Solution sentence about "the 5:48 p.m. claim draft" and "two-part financial motive" must be rewritten (motive is covering for an accident; Bay B-17 still appears).
+- 018: Kit names Talia Greer and Wet Aisle 6 (kept). On lock, the Sealed Solution "fatal bypass" sentence still fits; check "circuit-isolation proof" wording (P-6 lockout on C-11, PP-2 on C-14).
