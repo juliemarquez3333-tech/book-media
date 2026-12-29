@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='019'
-OUT='../drafts/WCF-019_The_Vanishing_Lot_'
-VER='v3'
+OUT='../cases/WCF-019_The_Vanishing_Lot_'
+VER='v4'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
 doc=lambda title,body:f'<div style="flex:1;border:1px solid #cdbb9f;background:#fffdf8;padding:10px 14px;font:13px/1.5 SE"><b>{title}</b><br>{body}</div>'
@@ -136,7 +136,7 @@ page(2,f'''<h2 style="margin-top:0">If you accused someone else</h2>
 <p><b>Hamid</b> drives the tug most evenings and was also on the night shift in 2021. But his only trip was the 5:40 auction-lane job (300 m), and from 6:02 to 7:15 he was on the wash-bay camera without a break.</p>
 <p><b>Coralie</b> found Dara, and had reasons to resent her: E-214 and the city complaint. But she was on the auction-office camera from 6:30 to 7:22, which covers the 6:48 to 6:58 trip and the 7:08 slip.</p>
 <p><b>Glenys</b> towed V-77 in and knew it well, and Dara was checking her bills. But the gate log has her off site from 6:20 to 7:41, and the gate is the only way in.</p>
-<h2>The investigators’ reconstruction</h2>{tab(['When','What happened'],[('Oct 8, 2021','E-214 leaves the yard at night using fob 31 and is found dumped after the Harlow Street hit-and-run.'),('Dec 23, 4:50 p.m.','Dara pins her note about the fob on the hold board.'),('5:40 to 5:51','Hamid takes lot 88 to the auction lane with the tug (300 m).'),('6:10 to 6:19','Mattias’s Row C battery check (220 m).'),('6:46','Dara scans E-214 in Bay E.'),('6:48 to 6:58','Mattias drives the tug into Bay E, strikes Dara, backs 1 m, crushes her against E-214 and drives back (184 m).'),('7:00','He calls her on the radio for the check, knowing she cannot answer.'),('7:08','He prints a slip saying Dara moved V-77 at 6:40, walks to Bay E and leaves it beside her.'),('7:26','Coralie finds Dara.')],['140px',None])}
+<h2>The investigators’ reconstruction</h2>{tab(['When','What happened'],[('Oct 8, 2021','E-214 leaves the yard at night using fob 31 and is found dumped after the Harlow Street hit-and-run.'),('Dec 23, 4:50 p.m.','Dara pins her note about the fob on the hold board.'),('5:40 to 5:51','Hamid takes lot 88 to the auction lane with the tug (300 m).'),('6:10 to 6:19','Mattias’s Row C battery check (220 m).'),('6:46','Dara scans E-214 in Bay E.'),('6:48 to 6:58','Mattias drives the tug into Bay E, strikes Dara, backs 1 m, crushes her against <span style="white-space:nowrap">E-214</span> and drives back (184 m).'),('7:00','He calls her on the radio for the check, knowing she cannot answer.'),('7:08','He prints a slip saying Dara moved V-77 at 6:40, walks to Bay E and leaves it beside her.'),('7:26','Coralie finds Dara.')],['140px',None])}
 <p style="margin-top:8px;font-size:14px"><b>Did you catch the killer?</b> Reply to your Red Case File email and tell me who you suspected first, and which clue changed your mind. I read every response. <i>Julie</i></p><p class=c style="margin-top:4px;font:700 13px PM;letter-spacing:3px;color:#7A161E">CASE STATUS: CLOSED</p>''','SEALED SOLUTION')]
 TI='The Vanishing Lot'
 with sync_playwright() as p:
