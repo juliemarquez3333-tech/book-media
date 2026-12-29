@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='018'
-OUT='../drafts/WCF-018_The_Closed_Loop_'
-VER='v3'
+OUT='../cases/WCF-018_The_Closed_Loop_'
+VER='v4'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
 doc=lambda title,body:f'<div style="flex:1;border:1px solid #cdbb9f;background:#fffdf8;padding:10px 14px;font:13px/1.5 SE"><b>{title}</b><br>{body}</div>'
@@ -120,7 +120,7 @@ S=[page(1,f'''<div class=k>WCF-{CN} // Sealed solution</div><h1 style="margin-bo
 <p>Garrick’s operator certificate was not his, and Talia was going to ask for the original at 7 p.m. He had set up the alarm with her: more than 1,000 liters lost between readings would send her to the tank. He started PP-2 on Tank 6 at 5:48, so the 6:00 reading showed 1,440 liters gone, and claimed it had run since 5:30 to point at Ruben. When she climbed the catwalk, he pushed her.</p><h2>How you could prove it</h2>
 {stp(1,'PP-2 ran once on Tank 6, for 49 minutes.','<p>Tank 6 fell 1,440 + 3,600 + 840 = 5,880 liters, which is 49 minutes at 120 a minute. The meter agrees: 0.22, 0.28, 0.28 and 0.13 kWh from 5:45 to 6:45. The controller counted 2 starts that day, and Ruben’s Q-5 job was one of them, so the Tank 6 run was a single start with no break.</p>')}
 {stp(2,'It started at 5:48 and stopped at 6:37.','<p>After 6:30 the tank lost 840 liters, 7 minutes, so the pump stopped at 6:37, when Dalia switched it off. 49 minutes back from 6:37 is 5:48, which fits the 12 minutes (1,440 liters, 0.22 kWh) before 6:00. P-6 was locked out the whole time.</p>')}
-{stp(3,'Garrick’s statement is false.','<p>He says PP-2 was running on Tank 6 on his walk-through, which his own radio calls put between 5:29 and 5:38. The tank was steady at 42,000 from 4:30 to 5:30, and C-14 drew nothing extra from 4:30 to 5:45. The only earlier load, 4:00 to 4:20, was Ruben’s job on Q-5.</p>')}
+{stp(3,'Garrick’s statement is false.','<p>He says PP-2 was running on Tank 6 on his walk-through, which his own radio calls put between 5:29 and 5:38. The tank was steady at 42,000 from 4:30 to 5:30, and C-14 drew nothing extra from 4:30 to 5:45. The earlier load, from 4:00 to 4:20, was Ruben’s <span style="white-space:nowrap">Q-5</span> job.</p>')}
 {stp(4,'He is the only one who could be in the grow hall at 5:48 and at 6:09 to 6:20.','<p>PP-2 starts only with its own switch, so someone stood in Aisle 6 at 5:48. Dalia was on the office camera, Ruben on the feed-store camera and Cornelius off site. Garrick has only his own round sheet, and the plant room opens straight into the hall with no camera.</p>')}
 {stp(5,'The motive is the certificate.','<p>His certificate number was someone else’s, the permit needs a certified operator, and Talia wanted the original at 7 p.m.</p>')}''','SEALED SOLUTION'),
 page(2,f'''<h2 style="margin-top:0">If you accused someone else</h2>
