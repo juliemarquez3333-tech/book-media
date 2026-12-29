@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='020'
-OUT='../drafts/WCF-020_The_Missing_Altitude_'
-VER='v3'
+OUT='../cases/WCF-020_The_Missing_Altitude_'
+VER='v4'
 TI='The Missing Altitude'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
@@ -118,7 +118,7 @@ page(2,f'''<h2 style="margin-top:0">If you accused someone else</h2>
 <p><b>Freya</b> was at the Summit with no camera, the hut door lets people out without a record, and Sera’s audit questioned her readings. But Sera never reached the Summit alive, and Freya’s console entries keep her in the Summit hut every 10 minutes from 2:00 to 4:30.</p>
 <p><b>Tova</b> stood to lose her paper and was also at the Summit at 3:52. But she was on the foot path until 3:36, and from the Summit she could not get back to Saddle before 4:56, after the killing and after the snowcat had left.</p>
 <p><b>Clement</b> needed a clean audit for the grant. But he was on the Base camera from 2:30 to 4:50, more than half an hour below Saddle.</p>
-<h2>The investigators’ reconstruction</h2>{tab(['When','What happened'],[('Dec 20 to 22','Joren takes barograph 57-418 from the Saddle store and lists it from his mailbox. Two psychrometers are also found missing.'),('Dec 27, 2:41 to 3:21','He drives Sera from Base to Saddle.'),('3:23 to 3:24','Sera checks in from Saddle, notes the empty cases and radios Base.'),('3:25 to 3:38','Joren kills her at Saddle.'),('3:52','He sends a SUMMIT check-in from her tablet, still at Saddle (649 hPa).'),('4:00','He leaves Saddle with her body.'),('4:31','On the way up, he radios that he is “still at Saddle”.'),('4:34 to 4:38','At the Summit he carries her to the rack, lays her on her back and shuts her oxygen valve.'),('4:38','He reports finding her.')],['140px',None])}
+<h2>The investigators’ reconstruction</h2>{tab(['When','What happened'],[('Dec 20 to 22','Joren takes barograph 57-418 from the Saddle store and lists it for sale through mailbox 14.'),('Dec 27, 2:41 to 3:21','He drives Sera from Base to Saddle.'),('3:23 to 3:24','Sera checks in from Saddle, notes the empty cases and radios Base.'),('3:25 to 3:38','Joren kills her at Saddle.'),('3:52','He sends a SUMMIT check-in from her tablet, still at Saddle (649 hPa).'),('4:00','He leaves Saddle with her body.'),('4:31','On the way up, he radios that he is “still at Saddle”.'),('4:34 to 4:38','At the Summit he carries her to the rack, lays her on her back and shuts her oxygen valve.'),('4:38','He reports finding her.')],['140px',None])}
 <p style="margin-top:8px;font-size:14px"><b>Did you catch the killer?</b> Reply to your Red Case File email and tell me who you suspected first, and which clue changed your mind. I read every response. <i>Julie</i></p><p class=c style="margin-top:4px;font:700 13px PM;letter-spacing:3px;color:#7A161E">CASE STATUS: CLOSED</p>''','SEALED SOLUTION')]
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page()
