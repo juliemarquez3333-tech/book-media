@@ -1,6 +1,6 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='021'
-OUT='../drafts/WCF-021_The_Last_Proof_'
+OUT='../cases/WCF-021_The_Last_Proof_'
 VER='v4'
 TI='The Last Proof'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
