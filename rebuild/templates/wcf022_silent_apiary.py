@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='022'
-OUT='../drafts/WCF-022_The_Silent_Apiary_'
-VER='v3'
+OUT='../cases/WCF-022_The_Silent_Apiary_'
+VER='v4'
 TI='The Silent Apiary'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
@@ -117,7 +117,7 @@ S=[page(1,f'''<div class=k>WCF-{CN} // Sealed solution</div><h1 style="margin-bo
 <p>Amity had seen Gareth with his second family in Fallowmere and gave him until May 1 to tell Philomena, her cousin. If the marriage ended, he lost his place at Blue Willow. He went into SP-1 with her at 6:21, killed her after her 6:24 entry, lit the generator at 6:31, left during the 6:33 to 6:34 door opening and dropped the latch. At 6:47 he radioed a swarm that never happened.</p><h2>How you could prove it</h2>
 {stp(1,'There was no swarm, and no hive was opened.','<p>It was 6.8°C and raining, and the handbook says bees stay in. A swarm would drop a hive’s scale by 1.5 kg or more and log thousands of departures; C-3 held at 44.9 kg with no departures. No lid opened anywhere, so Gareth never opened C-2, C-3 or C-4.</p>')}
 {stp(2,'The generator was lit at 6:31.','<p>Amity weighed cartridge 115 at 900 g; it was 648 g at 7:40, so 252 g burned. At 12 g a minute that is 21 minutes, and it stopped at 6:52, so it was lit at 6:31. A cartridge can only be lit once, so it burned without a break from then: nine minutes before the “swarm”.</p>')}
-{stp(3,'The killer lit it, then left at 6:33 to 6:34.','<p>No smoke reached Amity’s lungs, so she was dead before 6:31 and someone else pressed its ignition button inside SP-1. After 6:21 the door opened only once before 6:52, at 6:33, and the latch can only be dropped from outside. So the killer was in SP-1 at 6:31, walked out during the 6:33 to 6:34 opening and dropped the latch.</p>')}
+{stp(3,'The killer lit it, then left between 6:33 and 6:34.','<p>No smoke reached Amity’s lungs, so she was dead before 6:31 and someone else pressed its ignition button inside SP-1. After 6:21 the door opened only once before 6:52, at 6:33, and the latch can only be dropped from outside. So the killer was in SP-1 at 6:31, walked out during the 6:33 to 6:34 opening and dropped the latch.</p>')}
 {stp(4,'Only Gareth could be in SP-1 at 6:31.','<p>Ines opened the incubator (badge and thumbprint) at 6:31, five minutes away. Philomena opened it at 6:27 and 6:35: reaching SP-1 and back needs ten. Rafe’s camera still puts him at the bottler at 6:30, four minutes away. Gareth says he walked Amity to SP-1 at about 6:20, and nothing places him anywhere else.</p>')}
 {stp(5,'His story is the staging.','<p>The swarm, her run into SP-1 at 6:40 (the door never opened then) and the latch that “dropped when the door slammed” are all invented.</p>')}''','SEALED SOLUTION'),
 page(2,f'''<h2 style="margin-top:0">If you accused someone else</h2>
