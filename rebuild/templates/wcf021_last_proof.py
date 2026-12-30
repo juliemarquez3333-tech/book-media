@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='021'
 OUT='../drafts/WCF-021_The_Last_Proof_'
-VER='v3'
+VER='v4'
 TI='The Last Proof'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
@@ -78,7 +78,7 @@ P.append(page(4,f'''<div class=k>File B // The packet</div><h2 style="margin:6px
 <p style="margin-top:10px">Found on the Press 1 delivery board at 7:55. Nikos, fetching Silvan at 7:44, saw plate H-2 mounted on Press 1; Silvan put it back in the cabinet at 7:52. All 28 sheets are identical and printed on one side only, in Halvorsen Green ink on Lantern Laid cream paper.</p>
 <div class=k style="font-size:11px;margin:8px 0 2px">The job’s four plates</div>{tab(['Plate','Pages it prints'],plates,['70px',None])}
 <p style="font-size:13px;margin-top:-4px">Press 1 holds one plate at a time. A plate always prints the same four pages. Nikos made the four plates on January 4 and first put them in the cabinet at 5:20 p.m.; no other copies exist.</p></div></div>
-<div class=k style="font-size:11px;margin:6px 0 2px">Plate cabinet scanner · Jan 4 · every plate taken out or put back that day</div>{tab(['Time','Plate','Action','Badge'],cab,['70px','70px','110px',None])}'''))
+<div class=k style="font-size:11px;margin:6px 0 2px">Plate cabinet scanner · Jan 4 · all withdrawals and returns after 5:20 p.m.</div>{tab(['Time','Plate','Action','Badge'],cab,['70px','70px','110px',None])}'''))
 
 paper=[('5:33 p.m.','S. Hartigan','30 sheets','To Press 1'),('7:08 p.m.','S. Hartigan','30 sheets','To Press 1')]
 ctl=[('7:02','Power off at the isolator for service. Lockout tag: L. Corwin.'),('7:29','Power restored at the isolator.'),('7:31','Service cycle started from the floor panel with the override key.'),('7:31','Cycle stopped: obstruction inside the guard.')]
@@ -132,7 +132,7 @@ P.append(f'''<div class="p cv"><div class=fr></div><div class=c style="position:
 def stp(n,h,b): return f'<div style="display:flex;gap:16px;margin-bottom:4px"><div style="flex:none;width:44px;height:44px;border-radius:50%;background:#7A161E;color:#fff;font:700 26px/44px BS;text-align:center">{n}</div><div><div style="font:700 23px/1.15 BS;word-spacing:3px;margin-bottom:3px">{h}</div>{b}</div></div>'
 S=[page(1,f'''<div class=k>WCF-{CN} // Sealed solution</div><h1 style="margin-bottom:0">The Last Proof</h1><p class=i>Open only after you’ve named your killer.</p><div style="background:#7A161E;color:#fff;font:700 34px BS;padding:9px 20px;margin:8px 0 12px">THE KILLER IS SILVAN HARTIGAN</div>
 <p>Silvan had patented Leda’s register pins as his own and was days from a $210,000 licence; she was about to prove they were hers. He printed the Halvorsen packet early, then withdrew fresh paper at 7:08 and plate H-2 at 7:10 to fake a second run. At 7:29 he restored Press 2’s power, and at 7:31 he started the cycle with her inside.</p><h2>How you could prove it</h2>
-{stp(1,'The packet came from plate H-1.','<p>The sheet shows pages 1 and 16, and head-down 13 and 4. Only plate H-1 prints those pages; H-2 prints 2, 3, 14 and 15. H-1 was out of the cabinet only from 5:35 to 6:25, so that is when the packet was printed. The label’s “plate H-2, 7:15 to 7:45” is false, and so is his story that H-1 was too scratched to print.</p>')}
+{stp(1,'The packet came from plate H-1.','<p>The sheet shows pages 1 and 16, and head-down 13 and 4. Only plate H-1 prints those pages; H-2 prints 2, 3, 14 and 15. H-1 was out of the cabinet only from 5:35 to 6:25, so that is when the packet was printed. The label’s “plate H-2, 7:15 to 7:45” is false, and the packet shows he used H-1 for a full run, not just tried it and put it back.</p>')}
 {stp(2,'No Halvorsen proofs were printed in the claimed run.','<p>Silvan took 60 sheets: 30 at 5:33, 30 at 7:08. Police found 28 in the packet, 2 in the bin and 30 clean on the feed board: exactly 60. The only 30 printed sheets carry H-1’s pages; the second withdrawal is the 30 clean sheets. No H-2 sheet exists anywhere. The ink agrees: dry at 7:55, they had been printed by 6:55.</p>')}
 {stp(3,'The others could not be at the panel from 7:29 to 7:31.','<p>Nikos fed the processor upstairs at 7:28, 7:30 and 7:33, three minutes from the panel each way. Marta weighed cartons at the dock at 7:28, 7:30 and 7:32, two minutes away, and the courier watched her. Rosa was on a recorded video call at her desk from 7:18 to 7:47.</p>')}
 {stp(4,'Silvan was under a minute from the panel, with no record.','<p>Press 1 keeps no log; his only “record” is the packet, printed an hour earlier.</p>')}
