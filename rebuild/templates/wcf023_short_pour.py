@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='023'
-OUT='../drafts/WCF-023_The_Short_Pour_'
-VER='v3'
+OUT='../cases/WCF-023_The_Short_Pour_'
+VER='v4'
 TI='The Short Pour'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
@@ -126,7 +126,7 @@ page(2,f'''<h2 style="margin-top:0">If you accused someone else</h2>
 <p><b>Cyrus</b> was losing control of his cuts, and the spirit safe is his. But the glass held 61.4% spirit, not his 68.5%, and his valve turns at 4:07 and 4:10 keep him in the still house while the warehouse was occupied.</p>
 <p><b>Halina</b> found the body and had been turned down for blending. But her till sales at 4:08 and 4:11, with four visitors watching, keep her in the shop.</p>
 <p><b>Dougal</b> saw the note and handles the casks every day. But he signed the count sheet at 4:10 in the bottling hall, and the excise officer says he never left.</p>
-<h2>The investigators’ reconstruction</h2>{tab(['When','What happened'],[('Nov 2','The bank recalls Ember Vale’s $2.1 million loan, which Everett guaranteed.'),('Nov 20, 2:15','Bottle B-14 is filled: 1,203 g.'),('3:10 to 3:25','Ottilie draws samples from Casks 109, 110 and 111. <span style=white-space:nowrap>B-14</span> was poisoned some time after 2:15, most likely now, while her lab was empty.'),('3:40','She asks on the whiteboard for a Cask 112 pour by 4:45.'),('4:04 to 4:06','Everett ends his first call, takes the warehouse key from his office key safe and walks over.'),('4:06 to 4:13','He draws a 25 ml pour from Cask 112 and poisons it.'),('4:13 to 4:16','He leaves the poisoned glass on her hatch and is back on the phone at 4:16.'),('4:47 to 4:50','Ottilie takes the glass in from the hatch and drinks.'),('4:52','Halina finds her.')],['140px',None])}
+<h2>The investigators’ reconstruction</h2>{tab(['When','What happened'],[('Nov 2','The bank recalls Ember Vale’s $2.1 million loan, which Everett guaranteed.'),('Nov 20, 2:15','Bottle B-14 is filled: 1,203 g.'),('3:10 to 3:25','Ottilie draws samples from Casks 109, 110 and 111. <span style=white-space:nowrap>B-14</span> was poisoned some time after 2:15, most likely now, while her lab was empty.'),('3:40','She asks on the whiteboard for a Cask 112 pour by 4:45.'),('4:04 to 4:06','Everett ends his first call and walks to the warehouse with the key from his office safe.'),('4:06 to 4:13','He draws a 25 ml pour from Cask 112 and poisons it.'),('4:13 to 4:16','He leaves the poisoned glass on her hatch and is back on the phone at 4:16.'),('4:47 to 4:50','Ottilie takes the glass in from the hatch and drinks.'),('4:52','Halina finds her.')],['140px',None])}
 <p style="margin-top:8px;font-size:14px"><b>Did you catch the killer?</b> Reply to your Red Case File email and tell me who you suspected first, and which clue changed your mind. I read every response. <i>Julie</i></p><p class=c style="margin-top:4px;font:700 13px PM;letter-spacing:3px;color:#7A161E">CASE STATUS: CLOSED</p>''','SEALED SOLUTION')]
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page()
