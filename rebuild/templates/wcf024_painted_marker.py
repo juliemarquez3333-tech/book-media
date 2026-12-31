@@ -1,6 +1,6 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='024'
-OUT='../drafts/WCF-024_The_Painted_Marker_'
+OUT='../cases/WCF-024_The_Painted_Marker_'
 VER='v3'
 TI='The Painted Marker'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
