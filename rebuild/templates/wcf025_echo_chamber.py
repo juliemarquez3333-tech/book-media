@@ -1,6 +1,6 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='025'
-OUT='../drafts/WCF-025_The_Echo_Chamber_'
+OUT='../cases/WCF-025_The_Echo_Chamber_'
 VER='v4'
 TI='The Echo Chamber'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
