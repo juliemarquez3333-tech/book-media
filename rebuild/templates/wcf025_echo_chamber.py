@@ -1,7 +1,7 @@
 exec(open('lib.py').read().split('def nxt')[0])
 CN='025'
 OUT='../drafts/WCF-025_The_Echo_Chamber_'
-VER='v3'
+VER='v4'
 TI='The Echo Chamber'
 def page(n,b,doc='CASE FILE'): return f'<div class=p><div class=hd>THE RED CASE FILE | WCF-{CN} | {doc}</div>{b}<div class=ft>FOLLOW THE EVIDENCE. FIND THE KILLER. PROVE THE CASE. | {n}</div></div>'
 tab=lambda h,R,cw=None:'<table><tr>'+''.join(f'<th{(" style=width:"+cw[i]) if cw and cw[i] else ""}>{x}</th>' for i,x in enumerate(h))+'</tr>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in q)+'</tr>' for q in R)+'</table>'
@@ -42,7 +42,7 @@ def cov():
     s+='<g transform="rotate(-6 440 250)">'+r(370,222,150,64,'#f3ead9','rx="6" stroke="#c8202a" stroke-width="3"')+t(445,246,'ECHO DELAY',11,'#7A161E')+t(445,276,'0.42 s',28,'#2b211c','BS')+'</g>'
     return s+'</svg>'
 
-P=[f'<div class="p cv"><div class=fr></div><div class=c style="position:absolute;top:56px;left:0;right:0"><div class=k>THE RED CASE FILE · WEEKLY CASE FILE {CN}</div><div style="font:700 96px/.92 BS;margin:26px 0 24px">THE ECHO<br><span style="color:#c8202a">CHAMBER</span></div><div style="font:italic 21px Lora;margin-bottom:28px">The tunnel returned an echo<br>the killer could not explain.</div>{cov()}<div class=box style="margin-top:26px">{"".join(f"<div>{a}<small>{b}</small></div>" for a,b in [("4 SUSPECTS","ONE TUNNEL"),("5 CASE FILES","A TO E"),("3 RECORDINGS","ONE BANG"),("1 KILLER","PROVE IT")])}</div><p style="margin:30px auto 0;width:580px;font-size:16px">A kilometre of dark tunnel, two microphones, and four people with a story.<br>Time the sound, place the bang, test every story. Then make your accusation.</p></div><div class=ft style="bottom:56px">CASE STATUS: OPEN · REDCASEFILE.COM</div></div>']
+P=[f'<div class="p cv"><div class=fr></div><div class=c style="position:absolute;top:56px;left:0;right:0"><div class=k>THE RED CASE FILE · WEEKLY CASE FILE {CN}</div><div style="font:700 96px/.92 BS;margin:26px 0 24px">THE ECHO<br><span style="color:#c8202a">CHAMBER</span></div><div style="font:italic 21px Lora;margin-bottom:28px">The tunnel returned an echo<br>the killer could not explain.</div>{cov()}<div class=box style="margin-top:26px">{"".join(f"<div>{a}<small>{b}</small></div>" for a,b in [("4 SUSPECTS","ONE TUNNEL"),("5 CASE FILES","A TO E"),("4 RECORDINGS","ONE BANG"),("1 KILLER","PROVE IT")])}</div><p style="margin:30px auto 0;width:580px;font-size:16px">A kilometre of dark tunnel, two microphones, and four people with a story.<br>Time the sound, place the bang, test every story. Then make your accusation.</p></div><div class=ft style="bottom:56px">CASE STATUS: OPEN · REDCASEFILE.COM</div></div>']
 
 crew=[('Ruairi Brask','Tunnel foreman','#f0cba8','#a0522d','beard','Runs the tunnel crew. Ran his own lining firm until 2022.'),
 ('Celestine Nwosu','Control-room operator','#6b4430','#1a120c','bun','Runs the tunnel from the surface control room. Yolanda had turned down her promotion.'),
@@ -65,7 +65,7 @@ P.append(page(3,f'''<div class=k>File A // The tunnel</div><h2 style="margin:6px
 <p><b>Master clock.</b> Both sensors, the radio logger, the badge gates, the hoist and the valve recorder keep time from one clock, to a hundredth of a second. Times are a.m.</p></div></div>'''))
 
 rec=[('AS-1 (ch 300)','10:41:08.17','10:41:08.59'),('AS-2 (ch 700)','10:41:07.00','10:41:07.42')]
-P.append(page(4,f'''<div class=k>File B // The sound</div><h2 style="margin:6px 0 6px">Two microphones and a radio</h2>
+P.append(page(4,f'''<div class=k>File B // The sound</div><h2 style="margin:6px 0 6px">Two microphones and two radios</h2>
 {wave()}
 <div class=k style="font-size:11px;margin:10px 0 2px">Acoustic sensors · the 10:41 bang</div>{tab(['Sensor','Bang arrives','Echo arrives'],rec)}
 <div style="display:flex;gap:18px;margin-top:4px">{doc('ACOUSTIC SURVEY · HALDEN WATER','Sound travels through the drained tunnel at <b>343 metres per second</b>. Only the steel bulkhead at chainage 1,000 sends back a clear echo. The open portal, the shaft and the small chambers do not. No other loud sound was recorded between 10:00 and 11:00.')}
@@ -78,7 +78,7 @@ P.append(page(5,f'''<div class=k>File C // The calls</div><h2 style="margin:6px 
 <p style="font-size:13px;margin-top:-4px">Only one handset can transmit on a channel at a time. The control console is fixed to the desk in the surface control room and can only be used there.</p>
 <div style="display:flex;gap:18px;margin-top:8px">{doc('SHAFT 2 HOIST LOG','10:40:30: cage starts down with the tool pallet.<br>10:41:40: cage lands at the bottom.<br>10:48:10: bottom bell rung (push button at the bottom of the shaft only).<br>10:48:20: cage hoisted up, empty.')}
 {doc('HOIST RULE','The person at the bottom takes the pallet off the cage and then rings the bell. The cage waits at the bottom until the bell rings.')}</div>
-<div style="display:flex;gap:18px;margin-top:10px">{doc('BADGE GATES · UNDERGROUND AT 10:41','Yolanda: in at the portal 9:30.<br>Mateo: in at the portal 9:40.<br>Ruairi: in at Shaft 2 bottom 9:55.<br>Nobody else went underground until the paramedics at 11:05.')}{doc('MEDICAL EXAMINER','Yolanda was killed instantly by the falling segment. Paramedics reached her at 11:09.')}</div>'''))
+<div style="display:flex;gap:18px;margin-top:10px">{doc('BADGE GATES · UNDERGROUND AT 10:41','Yolanda: in at the portal 9:30.<br>Mateo: in at the portal 9:40.<br>Ruairi: in at Shaft 2 bottom 9:55.<br>Nobody else went underground until the paramedics, in by Shaft 2 at 11:05.')}{doc('MEDICAL EXAMINER','Yolanda was killed instantly by the falling segment. Paramedics reached her at 11:15.')}</div>'''))
 
 mv=[('Ruairi','Underground since 9:55. Radio call from handset H-4, 10:41:03 to 10:41:15 (File C).'),
 ('Celestine','Surface control room. The fixed console transmits at 10:40:58 and 10:41:18. She never badged underground.'),
